@@ -44,4 +44,7 @@ return {
       },
     },
   },
+  custom = {
+    "custom/dashboard",
+  },
 }

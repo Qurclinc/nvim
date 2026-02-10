@@ -57,4 +57,3 @@ vim.schedule(function()
     },
   })
 end)
-
